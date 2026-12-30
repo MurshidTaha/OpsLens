@@ -42,3 +42,9 @@ python -m http.server 8000
 Open http://localhost:8000. The tests cover chronological parsing, invalid input, evidence aggregation and runbook ranking. The sample is synthetic, and the input is limited to 1 MB.
 
 Model: https://huggingface.co/Xenova/all-MiniLM-L6-v2 (Apache-2.0 upstream MiniLM).
+
+## Live application
+
+https://opslens-jade.vercel.app/
+
+Chrome production test: grouped five errors in the ten-event sample, ranked database connection exhaustion first with real MiniLM hybrid retrieval, imported a separate authentication failure log and exported an incident report. Desktop and 390px viewport passed.
