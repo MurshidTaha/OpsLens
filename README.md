@@ -48,3 +48,7 @@ Model: https://huggingface.co/Xenova/all-MiniLM-L6-v2 (Apache-2.0 upstream MiniL
 https://opslens-jade.vercel.app/
 
 Chrome production test: grouped five errors in the ten-event sample, ranked database connection exhaustion first with real MiniLM hybrid retrieval, imported a separate authentication failure log and exported an incident report. Desktop and 390px viewport passed.
+
+## Engineering case study
+
+[Muhammad Taha’s project case study](https://tahagillani.me/projects/opslens) presents the architecture, verified results and scope of this project.
